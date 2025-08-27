@@ -22,7 +22,7 @@ public class SecurityConfig {
             @Bean
             public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
                 http
-                        //For cross site We need to diable ifBasic auth or jwt is enabled
+                        //For cross site We need to diable if Basic auth or jwt is enabled
                         .csrf(csrf -> csrf.disable())
                         .authorizeHttpRequests(auth -> auth
 
